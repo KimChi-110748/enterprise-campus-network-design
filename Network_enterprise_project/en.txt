@@ -1,0 +1,25 @@
+en
+conf t
+
+hostname Layer-3-Sw
+banner motd #This is Layer-3-Sw #
+
+line console 0
+password cisco
+login
+exit
+
+ip domain-name cisco.net
+username cisco password cisco
+crypto key generate rsa
+1024
+line vty 0 15
+password cisco
+login
+exit
+
+no ip domain-lookup
+enable password cisco
+service password-encryption
+
+do wr

@@ -1,0 +1,44 @@
+vlan 70
+vlan 80
+vlan 90
+vlan 100
+vlan 110
+vlan 120
+
+int vlan 70
+no shutdown
+ip add 192.168.11.129 255.255.255.192
+ip helper-address 192.168.12.193
+ex
+
+int vlan 80
+no shutdown
+ip add 192.168.11.193 255.255.255.192
+ip helper-address 192.168.12.193
+ex
+
+int vlan 90
+no shutdown
+ip add 192.168.12.1 255.255.255.192
+ip helper-address 192.168.12.193
+ex
+
+int vlan 100
+no shutdown
+ip add 192.168.12.65 255.255.255.192
+ip helper-address 192.168.12.193
+ex
+
+int vlan 110
+no shutdown
+ip add 192.168.12.129 255.255.255.192
+ip helper-address 192.168.12.193
+ex
+
+int vlan 120
+no shutdown
+ip add 192.168.12.193 255.255.255.192
+ex
+
+do wr
+

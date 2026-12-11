@@ -1,0 +1,28 @@
+int vlan 70
+no shutdown
+no ip helper-address 192.168.12.193
+ip helper-address 192.168.12.196
+ex
+
+int vlan 80
+no shutdown
+no ip helper-address 192.168.12.193
+ip helper-address 192.168.12.196
+ex
+
+int vlan 90
+no shutdown
+no ip helper-address 192.168.12.193
+ip helper-address 192.168.12.196
+ex
+
+int vlan 100
+no shutdown
+no ip helper-address 192.168.12.193
+ip helper-address 192.168.12.196
+ex
+
+int vlan 110
+no ip helper-address 192.168.12.193
+ip helper-address 192.168.12.196
+ex
