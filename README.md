@@ -4,8 +4,6 @@ A multi-floor enterprise network designed and simulated in **Cisco Packet Tracer
 The building has four floors. Each floor has its own Layer 3 switch and router,
 and every department is separated into its own VLAN.
 
-![Packet Tracer topology](Enterprise_network_project.png)
-
 ## Topology
 
 | Floor | Departments (VLAN) | Distribution | Router |
@@ -20,10 +18,6 @@ The 4 floor routers are linked together in a ring. Every L3 switch has
 uplinks to two routers for redundancy.
 
 **Server farm (VLAN 120):** DHCP server, Email server, HTTP server.
-
-### Logical diagram
-
-![Logical diagram](Bank%20Network%20Topology.drawio%20(1).png)
 
 ## Features
 
@@ -67,5 +61,3 @@ Router links: `10.10.10.40/30`, `10.10.10.44/30`
 
 - Cisco Packet Tracer
 - draw.io
-
-> ⚠️ This is a lab project. The configs use the demo password `cisco`. Don't reuse them on real equipment.
